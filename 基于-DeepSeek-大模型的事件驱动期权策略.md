@@ -10,7 +10,20 @@
 <p data-start="224" data-end="268" class=""><strong data-start="224" data-end="242">2024/9/24 新政落地</strong>：A 股大幅上涨，认购期权最高暴涨超 20 倍。</p>
 </li>
 <li data-start="269" data-end="312" class="">
-<p data-start="271" data-end="312" class=""><strong data-start="271" data-end="290">2025/4/3 美国关税升级</strong>：A 股开盘急跌，认沽期权暴涨超 20 倍。</p>
+<p data-start="271" data-end="312" class=""><strong data-start="271" data-end="290">2025/4/3 美国关税升级</strong>：A 股开盘急跌，认沽期权暴涨超 20 倍。
+
+* 4/3:特朗普的关税政策是4/3发起当时股价当日上涨0.15%
+* 4/4-5: 之后是中国假期，美股连续两日暴跌5%+
+* 4/7: A股出现2800+股票跌停，上涨下跌5.5%
+![C35A1690-2EA9-4F86-B816-EF13B5C630A8](https://github.com/user-attachments/assets/c3ac69fa-aaf0-44ec-921d-34f671a4cd28)
+
+![EFFB0BC4-9ED3-4F42-A8BF-3EC308F409DD](https://github.com/user-attachments/assets/17cbca75-1e12-422e-93dd-341b574935f5)
+
+
+
+
+
+</p>
 </li>
 </ul>
 <p data-start="314" data-end="356" class="">对于期权交易者，这类 <strong data-start="325" data-end="339">低频、高波动、高赔率</strong> 机会是长期盈利核心，但面临：</p>
