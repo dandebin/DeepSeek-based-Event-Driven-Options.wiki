@@ -294,9 +294,6 @@
 <li data-start="2164" data-end="2179" class="">
 <p data-start="2166" data-end="2179" class="">单品种风险敞口 ≤8%</p>
 </li>
-<li data-start="2182" data-end="2197" class="">
-<p data-start="2184" data-end="2197" class="">组合 Delta 中性</p>
-</li>
 <li data-start="2200" data-end="2209" class="">
 <p data-start="2202" data-end="2209" class="">新闻可信度验证</p>
 </li>
