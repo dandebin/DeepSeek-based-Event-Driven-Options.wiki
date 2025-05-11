@@ -22,6 +22,9 @@
 </li>
 </ul>
 <p data-start="314" data-end="356" class="">对于期权交易者，这类 <strong data-start="325" data-end="339">低频、高波动、高赔率</strong> 机会是长期盈利核心，但面临：</p>
+
+![image](https://github.com/user-attachments/assets/99a6bcd7-b0d0-490b-8e78-8211d015df60)
+
 <ul data-start="357" data-end="406">
 <li data-start="357" data-end="375" class="">
 <p data-start="359" data-end="375" class="">人工难以稳定追踪与识别事件；</p>
@@ -32,6 +35,7 @@
 <li data-start="390" data-end="406" class="">
 <p data-start="392" data-end="406" class="">情绪干扰、误判导致策略失效。</p>
 </li>
+
 </ul>
 <hr data-start="408" data-end="411" class="">
 <h3 data-start="413" data-end="425" class="">二、技术方案概述</h3>
@@ -310,6 +314,51 @@
 <ul data-start="2425" data-end="2447">
 <li data-start="2425" data-end="2435" class="">
 <p data-start="2427" data-end="2435" class="">逐笔归因分析</p>
+
+<table border="1" cellpadding="5" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Base_Date</th>
+      <th>Current_Date</th>
+      <th>Days_After</th>
+      <th>ETF_Price</th>
+      <th>Change_Pct</th>
+      <th>News_Title</th>
+      <th>Score</th>
+      <th>Importance</th>
+      <th>Sentiment</th>
+      <th>Scope</th>
+      <th>Srgency</th>
+      <th>Impact</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>2020/2/3</td><td>2020/2/3</td><td>T</td><td>2.707</td><td>-7.45</td><td>中央：所有紧缺物资实行国家统一调度</td><td>4</td><td>4</td><td>1</td><td>3</td><td>4</td><td>4</td></tr>
+    <tr><td>2020/2/3</td><td>2020/2/4</td><td>T+1</td><td>2.785</td><td>2.88</td><td>中央政治局：研究下一步疫情防控工作</td><td>0</td><td>4</td><td>0</td><td>3</td><td>4</td><td>3</td></tr>
+    <tr><td>2020/2/3</td><td>2020/2/5</td><td>T+2</td><td>2.801</td><td>0.57</td><td>总理主持会议提硬招：扩大武汉床位供给</td><td>0</td><td>4</td><td>0</td><td>3</td><td>4</td><td>4</td></tr>
+    <tr><td>2020/2/3</td><td>2020/2/6</td><td>T+3</td><td>2.842</td><td>1.46</td><td>习近平：要完善疫情防控相关立法</td><td>4</td><td>4</td><td>1</td><td>3</td><td>4</td><td>3</td></tr>
+    <tr><td>2020/7/6</td><td>2020/7/6</td><td>T</td><td>3.469</td><td>8.85</td><td>专家预计二季度GDP增幅大概率转正</td><td>4</td><td>4</td><td>1</td><td>3</td><td>3</td><td>4</td></tr>
+    <tr><td>2020/7/6</td><td>2020/7/7</td><td>T+1</td><td>3.402</td><td>-1.93</td><td>A股飙了</td><td>3</td><td>3</td><td>1</td><td>3</td><td>3</td><td>3</td></tr>
+    <tr><td>2020/7/6</td><td>2020/7/8</td><td>T+2</td><td>3.447</td><td>1.32</td><td>李克强:加大新型基础设施建设支持力度</td><td>4</td><td>4</td><td>1</td><td>3</td><td>3</td><td>4</td></tr>
+    <tr><td>2020/7/6</td><td>2020/7/9</td><td>T+3</td><td>3.459</td><td>0.35</td><td>七日内三城楼市政策收紧 市场持续分化</td><td>0</td><td>3</td><td>0</td><td>2</td><td>3</td><td>3</td></tr>
+    <tr><td>2022/3/15</td><td>2022/3/15</td><td>T</td><td>2.687</td><td>-5.12</td><td>杨洁篪同沙利文在罗马举行会晤</td><td>0</td><td>4</td><td>0</td><td>4</td><td>3</td><td>4</td></tr>
+    <tr><td>2022/3/15</td><td>2022/3/16</td><td>T+1</td><td>2.81</td><td>4.58</td><td>一文读懂</td><td>4</td><td>4</td><td>-1</td><td>3</td><td>4</td><td>4</td></tr>
+    <tr><td>2022/3/15</td><td>2022/3/17</td><td>T+2</td><td>2.857</td><td>1.67</td><td>刘鹤主持国务院金融委会议研究当前形势</td><td>4</td><td>4</td><td>1</td><td>4</td><td>4</td><td>5</td></tr>
+    <tr><td>2022/3/15</td><td>2022/3/18</td><td>T+3</td><td>2.891</td><td>1.19</td><td>2022年反垄断工作定调 重点做好五方面</td><td>0</td><td>4</td><td>0</td><td>4</td><td>4</td><td>4</td></tr>
+    <tr><td>2024/9/24</td><td>2024/9/24</td><td>T</td><td>2.45</td><td>5.15</td><td>聚焦|潘功胜、李云泽、吴清将答记者问</td><td>0</td><td>3</td><td>0</td><td>3</td><td>3</td><td>3</td></tr>
+    <tr><td>2024/9/24</td><td>2024/9/25</td><td>T+1</td><td>2.48</td><td>1.22</td><td>政策三箭齐发：救股市稳楼市促消费</td><td>5</td><td>5</td><td>1</td><td>4</td><td>4</td><td>5</td></tr>
+    <tr><td>2024/9/24</td><td>2024/9/26</td><td>T+2</td><td>2.618</td><td>5.56</td><td>就业重磅文件!中央层面出台"二十四条"</td><td>4</td><td>4</td><td>1</td><td>3</td><td>4</td><td>3</td></tr>
+    <tr><td>2024/9/24</td><td>2024/9/27</td><td>T+3</td><td>2.724</td><td>4.05</td><td>中央政治局会议七大看点权威解读</td><td>4</td><td>4</td><td>1</td><td>4</td><td>4</td><td>4</td></tr>
+    <tr><td>2024/9/26</td><td>2024/9/26</td><td>T</td><td>2.618</td><td>5.56</td><td>就业重磅文件!中央层面出台"二十四条"</td><td>4</td><td>4</td><td>1</td><td>3</td><td>4</td><td>3</td></tr>
+    <tr><td>2024/9/26</td><td>2024/9/27</td><td>T+1</td><td>2.724</td><td>4.05</td><td>中央政治局会议七大看点权威解读</td><td>4</td><td>4</td><td>1</td><td>4</td><td>4</td><td>4</td></tr>
+    <tr><td>2024/9/26</td><td>2024/9/28</td><td>T+2</td><td>N/A</td><td>N/A</td><td>中央政治局会议七大看点权威解读</td><td>4</td><td>4</td><td>1</td><td>3</td><td>4</td><td>4</td></tr>
+    <tr><td>2024/9/26</td><td>2024/9/29</td><td>T+3</td><td>N/A</td><td>N/A</td><td>王毅会见美国国务卿布林肯</td><td>0</td><td>4</td><td>0</td><td>4</td><td>3</td><td>3</td></tr>
+    <!-- 更多行可按同样格式添加 -->
+  </tbody>
+</table>
+
+
+
 </li>
 <li data-start="2438" data-end="2447" class="">
 <p data-start="2440" data-end="2447" class="">假阳性事件回溯</p>
@@ -332,6 +381,7 @@
       <th>阶段</th>
       <th>目标</th>
       <th>耗时</th>
+      <th>状态</th>
     </tr>
     <tr>
       <td><strong>数据基建</strong></td>
@@ -342,6 +392,7 @@
         </ul>
       </td>
       <td>2 天</td>
+      <td>完成</td>
     </tr>
     <tr>
       <td><strong>模型训练</strong></td>
@@ -352,6 +403,7 @@
         </ul>
       </td>
       <td>1 周</td>
+      <td>完成</td>
     </tr>
     <tr>
       <td><strong>交易对接</strong></td>
@@ -362,6 +414,7 @@
         </ul>
       </td>
       <td>1 周</td>
+      <td>完成</td>
     </tr>
     <tr>
       <td><strong>运维优化</strong></td>
@@ -372,6 +425,7 @@
         </ul>
       </td>
       <td>持续迭代</td>
+      <td>代办</td>
     </tr>
   </tbody>
 </table>
